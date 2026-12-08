@@ -1,86 +1,136 @@
-/* global $ */
-// Note: legacy parallax and carousel logic retained but disabled in the DOM/CSS.
-
-// Minimal scroll-based reveal animations and active TOC state
+// Minimal interactive controls: mobile menu, active nav tracking,
+// endorsement filter tabs, and viewport-aware video play/pause.
 document.addEventListener('DOMContentLoaded', function () {
-  var revealElements = document.querySelectorAll('.reveal');
-  var tocLinks = document.querySelectorAll('.toc a[href^="#"]');
-  var headshot = document.querySelector('header .headshot');
+  var navToggle = document.querySelector('.nav-toggle');
+  var siteNav = document.getElementById('site-nav');
+  var navLinks = document.querySelectorAll('.site-nav a[href^="#"]');
 
-  // Map section id -> nav link
+  // Mobile nav toggle
+  if (navToggle && siteNav) {
+    navToggle.addEventListener('click', function () {
+      var expanded = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!expanded));
+      siteNav.classList.toggle('is-open', !expanded);
+      navToggle.textContent = expanded ? 'Menu' : 'Close';
+    });
+
+    navLinks.forEach(function (link) {
+      link.addEventListener('click', function () {
+        navToggle.setAttribute('aria-expanded', 'false');
+        siteNav.classList.remove('is-open');
+        navToggle.textContent = 'Menu';
+      });
+    });
+  }
+
+  // Active nav highlighting
   var linkById = {};
-  tocLinks.forEach(function (link) {
+  navLinks.forEach(function (link) {
     var id = link.getAttribute('href').slice(1);
     if (id) linkById[id] = link;
   });
 
-  // If IntersectionObserver not supported, just show content and skip active states
-  if (!('IntersectionObserver' in window)) {
-    revealElements.forEach(function (el) {
-      el.classList.add('reveal-visible');
+  var sections = Object.keys(linkById)
+    .map(function (id) { return document.getElementById(id); })
+    .filter(Boolean);
+
+  if ('IntersectionObserver' in window && sections.length) {
+    var navObserver = new IntersectionObserver(function (entries) {
+      var best = null;
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        if (!best || entry.intersectionRatio > best.intersectionRatio) {
+          best = entry;
+        }
+      });
+      if (best && linkById[best.target.id]) {
+        navLinks.forEach(function (l) { l.classList.remove('is-active'); });
+        linkById[best.target.id].classList.add('is-active');
+      }
+    }, {
+      rootMargin: '-25% 0px -55% 0px',
+      threshold: [0, 0.2, 0.5, 0.8]
     });
-    return;
+
+    sections.forEach(function (sec) { navObserver.observe(sec); });
   }
 
-  // Reveal-once observer
-  var revealObserver = new IntersectionObserver(function (entries, obs) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('reveal-visible');
-        obs.unobserve(entry.target);
-      }
+  // Endorsement perspective filter
+  var filterButtons = document.querySelectorAll('.filter-btn');
+  var quoteCards = document.querySelectorAll('.quote-card');
+
+  function updateQuoteSpan() {
+    var visible = Array.prototype.filter.call(quoteCards, function (c) {
+      return !c.classList.contains('is-hidden');
     });
-  }, { threshold: 0.1 });
-
-  revealElements.forEach(function (el) {
-    revealObserver.observe(el);
-  });
-
-  // Active section observer for TOC highlighting
-  var sectionIds = Object.keys(linkById);
-  var sections = sectionIds.map(function (id) {
-    return document.getElementById(id);
-  }).filter(Boolean);
-
-  if (!sections.length) return;
-
-  function clearActive() {
-    tocLinks.forEach(function (link) {
-      link.classList.remove('is-active');
-    });
-  }
-
-  var activeObserver = new IntersectionObserver(function (entries) {
-    // Pick the section with the largest visible area
-    var mostVisible = null;
-
-    entries.forEach(function (entry) {
-      if (!entry.isIntersecting) return;
-      if (!mostVisible || entry.intersectionRatio > mostVisible.intersectionRatio) {
-        mostVisible = entry;
-      }
-    });
-
-    if (mostVisible) {
-      var id = mostVisible.target.id;
-      var link = linkById[id];
-      if (!link) return;
-      clearActive();
-      link.classList.add('is-active');
+    quoteCards.forEach(function (c) { c.classList.remove('is-span-full'); });
+    if (visible.length % 2 === 1 && visible.length > 1) {
+      visible[visible.length - 1].classList.add('is-span-full');
     }
-  }, {
-    // Use a centered band so the active section is the one near the middle of the viewport
-    root: null,
-    rootMargin: '-40% 0px -40% 0px',
-    threshold: [0, 0.25, 0.5, 0.75, 1]
-  });
-
-  sections.forEach(function (section) {
-    activeObserver.observe(section);
-  });
-
-  // Trigger headshot drop-in animation
-  if (headshot) {
-    headshot.classList.add('headshot-animate');
   }
+
+  updateQuoteSpan();
+
+  filterButtons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var filter = btn.getAttribute('data-filter');
+      filterButtons.forEach(function (b) {
+        var active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-selected', String(active));
+      });
+      quoteCards.forEach(function (card) {
+        var match = filter === 'all' || card.getAttribute('data-group') === filter;
+        card.classList.toggle('is-hidden', !match);
+      });
+      updateQuoteSpan();
+    });
+  });
+
+  // Video viewport playback + manual Play/Pause controls
+  var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var workVideos = document.querySelectorAll('.work-media');
+
+  workVideos.forEach(function (box) {
+    var video = box.querySelector('video');
+    var btn = box.querySelector('.media-toggle');
+    if (!video || !btn) return;
+
+    function syncButton(playing) {
+      btn.setAttribute('data-state', playing ? 'playing' : 'paused');
+      btn.textContent = playing ? 'Pause' : 'Play';
+    }
+
+    btn.addEventListener('click', function () {
+      if (video.paused) {
+        video.setAttribute('data-user-paused', 'false');
+        var p = video.play();
+        if (p && p.catch) p.catch(function () {});
+        syncButton(true);
+      } else {
+        video.setAttribute('data-user-paused', 'true');
+        video.pause();
+        syncButton(false);
+      }
+    });
+
+    if (!prefersReduced && 'IntersectionObserver' in window) {
+      var vidObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (video.getAttribute('data-user-paused') === 'true') return;
+          if (entry.isIntersecting) {
+            var p = video.play();
+            if (p && p.catch) p.catch(function () {});
+            syncButton(true);
+          } else if (!video.paused) {
+            video.pause();
+            syncButton(false);
+          }
+        });
+      }, { threshold: 0.35 });
+      vidObserver.observe(box);
+    } else {
+      syncButton(false);
+    }
+  });
 });

@@ -1,287 +1,525 @@
-npm
-  meta(name="viewport" content="width=device-width, initial-scale=1.0")
-  link(href="style.css" rel="stylesheet")
-  link(href="https://fonts.googleapis.com/css?family=Halant:400,600" rel="stylesheet")
+doctype html
+html(lang="en")
+  head
+    meta(charset="utf-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title Tyrale Bloomfield — Senior Director of Product Design
+    meta(name="description" content="Senior Director of Product Design with 20+ years of product leadership and 10+ years scaling global UX, research, and engineering organizations across AI/ML and enterprise SaaS.")
+    meta(property="og:title" content="Tyrale Bloomfield — Senior Director of Product Design")
+    meta(property="og:description" content="Scaling global UX, research, and front-end engineering organizations across AI-native enterprise SaaS, regulated fintech, and healthcare.")
+    meta(property="og:type" content="website")
+    meta(property="og:url" content="https://tyrale.com/")
+    meta(name="theme-color" content="#ffffff")
+    link(rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Courier,monospace' font-weight='700' font-size='18' fill='%23fff'%3ET.%3C/text%3E%3C/svg%3E")
+    link(rel="preconnect" href="https://fonts.googleapis.com")
+    link(rel="preconnect" href="https://fonts.gstatic.com" crossorigin)
+    link(href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet")
+    link(href="style.css" rel="stylesheet")
 
-  body
-    nav.toc
-        ul
-            li: a(href="#snapshot") Snapshot
-            li: a(href="#leadership") Leadership
-            li: a(href="#projects") Projects
-            li: a(href="#highlights") Highlights
-            li: a(href="#numbers") Numbers
-            li: a(href="#articles") Articles
-            li: a(href="#contact") Contact
-    .page
-      header
-          ul.intro
-              li.picture
-                  .headshot
-              li.content
-                  h1 Global Head of Product Design & UX Leader
-                  p.hero-subtitle Building high-performing design teams that ship complex AI/ML and enterprise products with clarity and confidence.
-              li.story
-                  p I love working with Designers, Engineers, and Executives. My career fulfillment has come from enabling teams to rise up with innovation and efficiency while building products. I strive to build the right relationship with each team member to help them find success in their own paths.
+  body#top
+    a.skip-link(href="#main-content") Skip to content
 
-    .leadership-snapshot.reveal#snapshot
-        h4 Leadership Snapshot
-        ul.snapshot-list
+    header.site-header
+      .container.header-inner
+        a.brand(href="#top") TYRALE BLOOMFIELD
+        button.nav-toggle(type="button" aria-expanded="false" aria-controls="site-nav") Menu
+        nav.site-nav#site-nav(aria-label="Primary")
+          a(href="#nda-scope") NDA Scope
+          a(href="#work") Work
+          a(href="#leadership") Leadership
+          a(href="#experience") Experience
+          a(href="#writing") Writing
+          a(href="#contact") Contact
+          a.nav-cta(href="files/Tyrale%20Bloomfield.pdf" target="_blank" rel="noopener noreferrer") Resume PDF
+
+    main#main-content
+      section.hero
+        .container
+          .hero-grid
+            .hero-main
+              h1
+                | Senior Director of
+                br
+                | Product Design
+              p.hero-lead 20+ years crafting digital products and 10+ years scaling globally distributed UX, research, and front-end engineering organizations across regulated enterprise SaaS, AI/ML platforms, and healthcare.
+              p.hero-sub Unifying design, engineering, and machine learning to deliver Gartner Magic Quadrant Leader platforms, $200M+ product transformations, and measurable gains in customer satisfaction and delivery velocity.
+              .hero-actions
+                a.btn.btn-primary(href="mailto:hello@tyrale.com?subject=Executive%20Portfolio%20%26%20NDA%20Walkthrough") Request NDA Walkthrough →
+                a.btn.btn-secondary(href="files/Tyrale%20Bloomfield.pdf" target="_blank" rel="noopener noreferrer") Download Resume (PDF)
+                a.btn.btn-ghost(href="https://linkedin.com/in/tyrale" target="_blank" rel="noopener noreferrer") LinkedIn ↗
+            aside.hero-portrait-col
+              .portrait-frame
+                img(src="./img/profile.jpg" alt="Portrait of Tyrale Bloomfield, Senior Director of Product Design")
+              dl.portrait-meta
+                .meta-row
+                  dt Location
+                  dd Nolensville, TN · Open to Remote
+                .meta-row
+                  dt Org Scope
+                  dd 15-person global UX, Research &amp; UI Dev team
+                .meta-row
+                  dt Industries
+                  dd FinTech Compliance · AI/ML · HealthTech
+
+          .impact-strip(aria-label="Executive Impact Highlights")
+            .impact-cell
+              .impact-value $200M+
+              .impact-label Product transformation aligned across 9 divisions
+            .impact-cell
+              .impact-value +90%
+              .impact-label User satisfaction lift with 0 eng headcount increase
+            .impact-cell
+              .impact-value -60%
+              .impact-label Design-to-dev build time via Global Design System
+            .impact-cell
+              .impact-value -75%
+              .impact-label Post-release design defects via QA governance
+
+      section.section.nda-section#nda-scope
+        .container
+          .section-head
+            h2 Executive Scope Under NDA
+            .section-actions
+              a.text-link(href="mailto:hello@tyrale.com?subject=NDA%20Portfolio%20Review%20Request") Schedule private walkthrough →
+          p.section-intro The past decade of my leadership spans regulated financial archiving (80% of Tier 1 banks), enterprise AI/ML model-building, and clinical EHR systems governed by strict NDAs. Below is how I structure organizations, systems, and outcomes—without exposing proprietary client interfaces.
+
+          .operating-model(aria-label="Design Leadership Operating Model")
+            .model-node
+              .model-step 01 / EVIDENCE
+              .model-title Enterprise Research Ops
+              .model-desc Monthly customer work-backs &amp; instrumented telemetry
+            .model-arrow(aria-hidden="true") →
+            .model-node
+              .model-step 02 / ARCHITECTURE
+              .model-title Global Design System
+              .model-desc Industry-agnostic tokens, components &amp; accessibility
+            .model-arrow(aria-hidden="true") →
+            .model-node
+              .model-step 03 / STRATEGY
+              .model-title AI-Native Workflows
+              .model-desc Human-in-the-loop LLM &amp; ML collaboration
+            .model-arrow(aria-hidden="true") →
+            .model-node
+              .model-step 04 / GOVERNANCE
+              .model-title Design QA Telemetry
+              .model-desc Gainsight, Datadog &amp; WalkMe defect reduction
+
+          .nda-ledger(role="region" aria-label="NDA Case Dossiers")
+            mixin nda-item(index, title, org, metric, summary, bullets)
+              details.nda-row(open=attributes.open)
+                summary.nda-summary
+                  span.nda-index= index
+                  span.nda-title= title
+                  span.nda-org= org
+                  span.nda-metric= metric
+                  span.nda-toggle(aria-hidden="true")
+                .nda-body
+                  p= summary
+                  ul.nda-bullets
+                    each b in bullets
+                      li= b
+
+            +nda-item(
+              "01",
+              "Enterprise AI Compliance & Archiving Suite",
+              "Smarsh · 7,500+ clients",
+              "+90% CSAT · -40% workflow steps",
+              "Directed product design across Smarsh's Gartner Magic Quadrant Leader (DCGAS) enterprise compliance suite serving 80% of Tier 1 banks, aligning UX strategy to a $200M product transformation across 9 divisions.",
+              [
+                "Launched generative AI and LLM workflows—automated content analysis, smart search, and conversational AI—across 7,000+ clients on 4 continents.",
+                "Drove a 90% increase in user satisfaction with zero increase in engineering headcount while cutting user workflow steps by 40%.",
+                "Built, scaled, and mentored a 15-person global org across product designers, UX researchers, UI developers, and content strategists."
+              ]
+            )(open=true)
+
+            +nda-item(
+              "02",
+              "Industry-Agnostic Global Design System & QA",
+              "Smarsh · 9 product divisions",
+              "-60% build time · -75% defects",
+              "Conceived, researched, documented, and shipped Smarsh's first Global Design System alongside a standardized Design QA governance loop across FinTech, Healthcare, and multi-language regulatory deployments.",
+              [
+                "Reduced design-to-development build time by 60% across 5+ product and engineering squads spanning 9 countries and 7+ languages.",
+                "Instituted Design QA governance instrumented with Gainsight, Datadog, and WalkMe, cutting post-release design defects by 75%."
+              ]
+            )
+
+            +nda-item(
+              "03",
+              "Zero-to-One Enterprise Remote Research Program",
+              "Digital Reasoning / Smarsh",
+              "89 sessions in month 1 · 0 → 68 users",
+              "Built an enterprise user research practice from zero despite strict on-premise data restrictions and globally distributed financial analysts.",
+              [
+                "Solved data-residency and logistics constraints by deploying 24 instrumented Chromebooks with third-party remote capture.",
+                "Recorded 1,503 minutes and logged 583 actionable tasks across 89 sessions in month one, growing from 0 to 68 active enterprise participants."
+              ]
+            )
+
+            +nda-item(
+              "04",
+              "AI/ML Surveillance & Model-Building Platforms",
+              "Digital Reasoning · Patented UX",
+              "10M+ emails/day · -80% build time",
+              "Partnered with ML data scientists and subject-matter experts to design collaborative model-training tools and multimodal surveillance workflows.",
+              [
+                "Cut SME and data-scientist model-building time by 80% through rapid iteration, versioning, and shared community templates.",
+                "Designed communication surveillance workflows processing 10M+ daily emails and 120+ hours of audio hourly; awarded multiple UX design patents."
+              ]
+            )
+
+            +nda-item(
+              "05",
+              "Predictive ML/AI Mobile Electronic Health Record",
+              "Allscripts / Avenel · 200+ person org",
+              ">4 hrs → <30 min daily EHR time",
+              "Led UX transformation across a 200+ person product organization and managed an 8-person design and research team supporting 3 clinical product lines.",
+              [
+                "Launched the organization's first predictive ML/AI mobile EHR, reducing physician documentation time by 45% and total daily EHR time from >4 hours to <30 minutes.",
+                "Cut clinician onboarding time by 60%, established a National Physician User Group, and earned multiple UX design patents."
+              ]
+            )
+
+      section.section.work-section#work
+        .container
+          .section-head
+            h2 Public &amp; Shipped Highlights
+            span.section-count 08 Selected Programs
+          p.section-intro Publicly releasable product captures, systems, and leadership engagements—demonstrating craft standards alongside executive scale.
+
+          .work-list
+            mixin work-item(num, title, role, mediaType, mediaSrc, posterSrc, logoSrc, logoAlt, summary, proof, linkHref, linkLabel)
+              article.work-card
+                .work-media
+                  if mediaType === 'video'
+                    video.work-video(src=mediaSrc poster=posterSrc muted loop playsinline preload="none" aria-label=title + " product preview")
+                    button.media-toggle(type="button" aria-label="Play or pause " + title + " video" data-state="paused") Play
+                  else
+                    img.work-image(src=mediaSrc alt=title + " product preview" loading="lazy")
+                .work-body
+                  .work-meta-row
+                    span.work-num= num
+                    .work-brand
+                      if logoSrc
+                        img.work-logo(src=logoSrc alt=logoAlt loading="lazy")
+                      span.work-role= role
+                  h3.work-title= title
+                  p.work-summary= summary
+                  p.work-proof= proof
+                  if linkHref
+                    a.text-link(href=linkHref target="_blank" rel="noopener noreferrer")= linkLabel + " ↗"
+
+            +work-item(
+              "01",
+              "Smarsh Enterprise Suite",
+              "Senior Director of Product Design · 2017–Present",
+              "video",
+              "./img/smarsh.mp4",
+              "./img/posters/smarsh.jpg",
+              "./img/smarsh-logo.png",
+              "Smarsh",
+              "Enterprise communications archiving and AI-driven compliance surveillance recognized as a Gartner Magic Quadrant Leader.",
+              "7,500+ enterprise customers · 80% of Tier 1 banks · +90% user satisfaction",
+              "https://www.smarsh.com",
+              "smarsh.com"
+            )
+
+            +work-item(
+              "02",
+              "Conduct Surveillance AI",
+              "Global Head of Product Design",
+              "video",
+              "./img/dr.mp4",
+              "./img/posters/dr.jpg",
+              "./img/dr-logo.png",
+              "Digital Reasoning",
+              "Patented AI/ML platform turning multi-channel communications and structured telemetry into discoverable, auditable risk insights.",
+              "10M+ daily emails · 120+ hrs audio/hr · Multiple UX design patents",
+              "https://www.smarsh.com",
+              "Platform overview"
+            )
+
+            +work-item(
+              "03",
+              "Enterprise User Research Program",
+              "Research Program Architecture",
+              "video",
+              "./img/drvideo.mp4",
+              "./img/posters/drvideo.jpg",
+              "./img/dr-logo.png",
+              "Digital Reasoning",
+              "Structured global research pipeline converting live analyst sessions into trackable, cross-referenced product decisions across engineering squads.",
+              "89 sessions in month 1 · 583 actionable tasks · 1,503 mins captured",
+              "https://uxdesign.cc/empowering-enterprise-users-to-become-experience-advocates-181b2a0e82e",
+              "Read case article"
+            )
+
+            +work-item(
+              "04",
+              "Avenel / Veradigm Mobile EHR",
+              "Director of User Experience · 2016–2017",
+              "video",
+              "./img/medical.mp4",
+              "./img/posters/medical.jpg",
+              "./img/vera-logo.png",
+              "Veradigm",
+              "Predictive ML/AI mobile Electronic Health Record simplifying tablet-first clinical charting, orders, and reconciliation.",
+              "45% less charting time · 60% faster clinician training · 8-person org",
+              "https://veradigm.com/",
+              "veradigm.com"
+            )
+
+            +work-item(
+              "05",
+              "Startbox Surgical Safety",
+              "Product & UX Design",
+              "video",
+              "./img/startbox.mp4",
+              "./img/posters/startbox.jpg",
+              "./img/start-logo.png",
+              "Startbox",
+              "Real-time, data-driven OR safety workflow built to prevent wrong-site surgery and systematically capture clinical near-misses.",
+              "Zero-ambiguity surgical checklist & real-time telemetry",
+              "https://startboxor.com",
+              "startboxor.com"
+            )
+
+            +work-item(
+              "06",
+              "Shade.io Clinical UV Wearable",
+              "Creative Director (UX) · Very",
+              "video",
+              "./img/shade.mp4",
+              "./img/posters/shade.jpg",
+              "./img/shade-logo.png",
+              "Shade",
+              "Companion mobile experience for a medical-grade UV wearable sensor helping photosensitive patients manage cumulative exposure.",
+              "Hardware-to-mobile telemetry · Clinical trial UX",
+              "https://verypossible.com/case-studies/shade",
+              "Case study"
+            )
+
+            +work-item(
+              "07",
+              "Very — Distributed Design Sprints",
+              "Creative Director (UX) · 2014–2016",
+              "video",
+              "./img/very.mp4",
+              "./img/posters/very.jpg",
+              "./img/very-logo.png",
+              "Very",
+              "Directed UX strategy and executive design reviews across client product roadmaps in a high-velocity, fully distributed consultancy.",
+              "28 design sprints facilitated in 2 years across engineering squads",
+              "https://verypossible.com",
+              "verypossible.com"
+            )
+
+            +work-item(
+              "08",
+              "Army National Guard Digital Ecosystem",
+              "Interactive Creative Director · Iostudio",
+              "image",
+              "./img/guard.png",
+              "",
+              "./img/army-logo.png",
+              "Army National Guard",
+              "Led digital ecosystem across nationalguard.com, mobile apps, social growth, and the online enlistment platform—expanded to two additional branches.",
+              "$20M+ contracts · 10% → 90% online enlistments in 14 mos · 2× IMA Best in Class",
+              "https://nationalguard.com",
+              "nationalguard.com"
+            )
+
+      section.section.leadership-section#leadership
+        .container
+          .section-head
+            h2 Leadership &amp; Endorsements
+          p.section-intro I build high-trust design organizations that operate as strategic partners to Product, Engineering, Data Science, and Executive leadership—turning ambiguity into evidence and evidence into shipped outcomes.
+
+          .pillars-grid
+            .pillar
+              h3 Org &amp; Mentorship
+              p Scaling global multidisciplinary teams (15+ designers, researchers, UI developers, content strategists) with clear career architecture and candid, objective feedback.
+            .pillar
+              h3 Systems &amp; Governance
+              p Eliminating cross-product friction through global design systems, DesignOps rituals, and telemetry-backed Design QA (Gainsight, Datadog, WalkMe).
+            .pillar
+              h3 Evidence &amp; AI Fluency
+              p Embedding continuous user research and human-in-the-loop generative AI workflows directly into product roadmaps and executive decision-making.
+
+          .filter-bar(role="tablist" aria-label="Filter endorsements by perspective")
+            button.filter-btn.is-active(type="button" role="tab" aria-selected="true" data-filter="all") All Perspectives (7)
+            button.filter-btn(type="button" role="tab" aria-selected="false" data-filter="exec") Executive Leadership (4)
+            button.filter-btn(type="button" role="tab" aria-selected="false" data-filter="product") Product &amp; Design (3)
+
+          .quotes-grid
+            mixin quote-card(group, quote, author, role)
+              blockquote.quote-card(data-group=group)
+                p.quote-text “#{quote}”
+                footer.quote-footer
+                  span.quote-author= author
+                  span.quote-role= role
+
+            +quote-card(
+              "exec",
+              "Tyrale strives for excellence in everything he does. This is evident in the tools he chooses, the processes he creates, and his work itself. He has taken an active role in leading others forward. He knows what 'great' looks like, and can infuse the drive for excellence in others. Consistently channels frustration towards transformation.",
+              "Jeff Franks",
+              "Executive — President"
+            )
+            +quote-card(
+              "exec",
+              "Tyrale brings a strong mix of opinion, humor, and passion to conversations. He takes time to compliment and constructively critique his fellow co-workers. He is not afraid to deliver a tough conversation, and yet does not make it personal.",
+              "Brandon Carl",
+              "Executive — Chief Product Officer"
+            )
+            +quote-card(
+              "exec",
+              "Tyrale doesn't bring his own agenda. Rather, he brings his talents towards helping us win our market, and the hearts and minds of our customers.",
+              "Jim Hewitt",
+              "Executive — EVP, Solutions"
+            )
+            +quote-card(
+              "exec",
+              "Tyrale has done a fantastic job leveraging product design principles to persuade the right people to produce optimal results. By focusing on intent and removing emotion from the equation, all people involved can objectively debate how best to solve the problem at hand.",
+              "Kate Palazzolo",
+              "Sales Executive — VP Solution Sales"
+            )
+            +quote-card(
+              "product",
+              "There have been numerous times where the design has been challenged with feature parity. Each time, Tyrale has devised creative solutions to improve the user experience, and set the product up for success. His ability to think through problems and features with the broader context in mind has led to simple yet robust designs.",
+              "Jena Acuff",
+              "Product Management — Director of Product Management"
+            )
+            +quote-card(
+              "product",
+              "I respect Tyrale's opinions and welcome his feedback. He provides positive feedback when appropriate, but certainly doesn't overdo it. I really appreciate this aspect of Tyrale's feedback. His constructive feedback is important, as he identifies issues and raises the concern.",
+              "Josh Goodwin",
+              "Design Leadership — Senior Principal UX Designer"
+            )
+            +quote-card(
+              "product",
+              "I truly appreciate how often Tyrale takes the time to provide constructive feedback on how I can become the best version of myself. I appreciate his ability to remove emotion and help me see things objectively to ultimately derive the best solution.",
+              "Nikki Davis",
+              "Direct Report — Senior UX Designer"
+            )
+
+      section.section.experience-section#experience
+        .container
+          .section-head
+            h2 Experience &amp; Recognition
+            a.text-link(href="files/Tyrale%20Bloomfield.pdf" target="_blank" rel="noopener noreferrer") Full CV (PDF) ↗
+
+          .ledger
+            .ledger-row
+              .ledger-date Dec 2017 – Present
+              .ledger-role
+                h3 Smarsh — Senior Director of Product Design
+                p.ledger-loc Remote (Nashville, TN)
+                p Directed product design across the Gartner Magic Quadrant Leader enterprise archiving and compliance suite (7,500+ enterprise clients, 80% of Tier 1 banks). Aligned UX to a $200M transformation across 9 divisions, launched generative AI/LLM workflows, shipped Smarsh's first Global Design System (-60% build time), instituted Design QA (-75% defects), and built a 15-person global org.
+            .ledger-row
+              .ledger-date May 2016 – Dec 2017
+              .ledger-role
+                h3 Allscripts / Avenel — Director of User Experience
+                p.ledger-loc Remote (Chicago, IL)
+                p Led UX transformation across a 200+ person product org and managed an 8-person team across 3 clinical product lines. Launched a predictive ML/AI mobile EHR (-45% documentation time, -60% clinician training time).
+            .ledger-row
+              .ledger-date Oct 2014 – May 2016
+              .ledger-role
+                h3 Very — Creative Director (UX)
+                p.ledger-loc Remote (Chattanooga, TN)
+                p Directed UX strategy, executive design reviews, and 28+ rapid design sprints across distributed client product and engineering teams.
+            .ledger-row
+              .ledger-date Feb 2012 – Oct 2014
+              .ledger-role
+                h3 MEDHOST, Inc. — Senior UX Designer (Team Lead)
+                p.ledger-loc Nashville, TN
+                p Led UX and visual design initiatives across clinical healthcare software and web platforms, establishing interaction standards across product and engineering.
+            .ledger-row
+              .ledger-date Aug 2009 – Jan 2012
+              .ledger-role
+                h3 Iostudio LLC — Interactive Creative Director
+                p.ledger-loc Nashville, TN
+                p Primary lead in winning $20M+ in contracts for the Army National Guard digital ecosystem; scaled online enlistments from 10% to 90% in 14 months and reached 1M Facebook followers.
+            .ledger-row
+              .ledger-date 2005 – 2009
+              .ledger-role
+                h3 Earlier Leadership &amp; Art Direction
+                p.ledger-loc Santa Monica · Las Vegas · Michigan
+                p Lead Web Designer at Revolution Prep LLC (TutorSource); Interactive Art Director / IA at SK+G Advertising (MGM Mirage &amp; $500K+/mo e-commerce, +200% click-to-purchase); Interactive Designer at Palazzolo Design Studio; Principal at Tyrale.com.
+
+          .credentials-grid
+            .credential-block
+              h3 Patents &amp; Recognition
+              ul
+                li Multiple UX Design Patents (AI/ML Surveillance &amp; Clinical EHR workflows)
+                li Gartner Magic Quadrant Leader (DCGAS) product design leadership
+                li 5× American Advertising Federation ADDY Awards (1 Gold, 4 Silver)
+                li 2× Interactive Media Awards Best in Class (nationalguard.com)
+                li West Michigan Ad Council A&amp;D Hall of Fame (Interactive)
+            .credential-block
+              h3 Education &amp; Community
+              ul
+                li The Polishing Center — Post-Graduate Study in Art Direction (2005–2006)
+                li Grand Valley State University — B.A., Advertising &amp; Public Relations (2002–2006)
+                li Greater Nashville Website Administrator, JustServe.org (2016–Present)
+                li Cubmaster, Boy Scouts of America
+
+      section.section.writing-section#writing
+        .container
+          .section-head
+            h2 Selected Writing
+            a.text-link(href="https://medium.com/@tyrale" target="_blank" rel="noopener noreferrer") medium.com/@tyrale ↗
+
+          ul.writing-list
             li
-                span.label Roles
-                span.value Global Head of Product Design, Director of User Experience, Creative Director (UX)
+              a(href="http://bit.ly/2GTtA64" target="_blank" rel="noopener noreferrer")
+                span.writing-title Empowering enterprise users to become experience advocates
+                span.writing-arrow ↗
             li
-                span.label Teams led
-                span.value Cross-functional product design teams across research, UX, and visual design
+              a(href="http://bit.ly/2Umzfty" target="_blank" rel="noopener noreferrer")
+                span.writing-title Designing non-linear navigation for machine learning and topic modeling experiences
+                span.writing-arrow ↗
             li
-                span.label Scale
-                span.value Products used across multiple industries, countries, and regulatory environments
+              a(href="http://bit.ly/3baY6pV" target="_blank" rel="noopener noreferrer")
+                span.writing-title Idea to validation and decision: one design process in practice
+                span.writing-arrow ↗
             li
-                span.label Operating style
-                span.value Outcome-focused, coaching-heavy, and systems-oriented design leadership
-
-    .leadership.reveal#leadership       
-        h4 Leadership
-        ul.items
-            //- li.video
-            //-     video(src=("./img/drvideo.mp4") poster=("https://source.unsplash.com/500x300") autoplay loop muted)
-            li.content
-                #slideshow
-                    button(onclick="plusDivs(+1)") →
-                    mixin slide(credit,quote)
-                        .slide
-                            p.quote=quote
-                            p.credit=credit
-                    +slide("Nikki Davis | Senior UX Designer","I truly appreciate how often Tyrale takes the time to provide constructive feedback on how I can become the best version of myself. I appreciate his ability to remove emotion and help me see things objectively to ultimately derive the best solution.")
-                    +slide("Brandon Carl | Chief Product Officer","Tyrale brings a strong mix of opinion, humor, and passion to conversations. He takes time to compliment and constructively critique his fellow co-workers. He is not afraid to deliver a tough conversation, and yet does not make it personal.")
-                    +slide("Josh Goodwin | Senior Principle UX Designer","I respect Tyrale's opinions and welcome his feedback.  He provides positive feedback when appropriate, but certainly doesn't overdue it.  I really appreciate this aspect of Tyrale's feedback.  His constructive feedback is important, as he identifies issues and raises the concern. ")
-                    +slide("Jena Acuff | Director of Product Management","There have been numerous times where the design has been challenged with feature parity. Each time, Tyrale has devised creative solutions to improve the user experience, and set the product up for success. His ability to think through problems and features with the broader context in mind has led to a simple, yet robust designs.")
-                    +slide("Jeff Franks | President","Tyrale strives for excellence in everything he does. This is evident in the tools he chooses, the processes he creates, and his work itself. He has taken an active role in leading others forward. He knows what 'great' looks like, and can infuse the drive for excellence in others. Consistently channels frustration towards transformation.")
-                    +slide("Kate Palazzolo | VP Solution Sales","Tyrale has done a fantastic job leveraging product design principles to persuade the right people to produce optimal results. By focusing on intent and removing emotion from the equation, all people involved can objectively debate how best to solve the problem at hand.")
-                    +slide("Jim Hewitt | EVP, Solutions","Tyrale doesn't bring his own agenda. Rather, he brings his talents towards helping us win our market, and the hearts and minds of our customers.")
-
-    .leadership-list-container.reveal
-        p.leadership-approach I lead with clarity, candor, and care—building design teams that are trusted partners to Product, Engineering, and the business. My focus is on creating the systems, feedback rituals, and research practices that help teams move from opinion to evidence, and from reactive delivery to intentional product strategy.
-        p.leadership-approach-small This is how people I work with describe that experience:
-        ul.leadership-list
-            li.leadership-item
-                p.quote I truly appreciate how often Tyrale takes the time to provide constructive feedback on how I can become the best version of myself. I appreciate his ability to remove emotion and help me see things objectively to ultimately derive the best solution.
-                p.credit Direct report — Nikki Davis, Senior UX Designer
-            li.leadership-item
-                p.quote Tyrale brings a strong mix of opinion, humor, and passion to conversations. He takes time to compliment and constructively critique his fellow co-workers. He is not afraid to deliver a tough conversation, and yet does not make it personal.
-                p.credit Product leadership — Brandon Carl, Chief Product Officer
-            li.leadership-item
-                p.quote I respect Tyrale's opinions and welcome his feedback. He provides positive feedback when appropriate, but certainly doesn't overdue it. I really appreciate this aspect of Tyrale's feedback. His constructive feedback is important, as he identifies issues and raises the concern.
-                p.credit Design leadership — Josh Goodwin, Senior Principal UX Designer
-            li.leadership-item
-                p.quote There have been numerous times where the design has been challenged with feature parity. Each time, Tyrale has devised creative solutions to improve the user experience, and set the product up for success. His ability to think through problems and features with the broader context in mind has led to simple yet robust designs.
-                p.credit Product management — Jena Acuff, Director of Product Management
-            li.leadership-item
-                p.quote Tyrale strives for excellence in everything he does. This is evident in the tools he chooses, the processes he creates, and his work itself. He has taken an active role in leading others forward. He knows what “great” looks like, and can infuse the drive for excellence in others. Consistently channels frustration towards transformation.
-                p.credit Executive — Jeff Franks, President
-            li.leadership-item
-                p.quote Tyrale has done a fantastic job leveraging product design principles to persuade the right people to produce optimal results. By focusing on intent and removing emotion from the equation, all people involved can objectively debate how best to solve the problem at hand.
-                p.credit Sales leadership — Kate Palazzolo, VP Solution Sales
-            li.leadership-item
-                p.quote Tyrale doesn't bring his own agenda. Rather, he brings his talents towards helping us win our market, and the hearts and minds of our customers.
-                p.credit Executive — Jim Hewitt, EVP, Solutions
-
-    .recent.reveal#projects
-        h4 Recent Projects
-        p The majority of my projects over the last few years are underneath layers of verbose NDA's. Here is a succinct list of these projects, with product names witheld. 
-        mixin recent-project(title, body)
-            .recent-project.reveal
-                p.strong.title= title
-                p= body
-                ul
-                    if block
-                        block
-                    else
-                        p No content provided
-
-        +recent-project('Industry Agnostic Design System', 
-        'The unique challenge here was a system that could support multiple use cases across different industries. FinTech, Customer Support, Healthcare, Human Trafficking, and Community moderation are among the high level industry categories. Each with their respective regulatory and configuration needs.')
-            li 9 countries
-            li 7+ languages
-            li 5 pm &amp; dev teams
-            li HSBC, Wells Fargo, Barclays, UBS, HCA, et. al.
-            li Focused on analyzing Human communication
-            li End user agnostic workflows
-
-        +recent-project('Enterprise Remote User Research Program',
-        'Limited access to user data, end users globally located, and bespoke on-premise configurations created a challenge when creating a User Research program from zero. Solving the problem required some creative problem solving, layered over logistic hurdles, and resulted in a third-party integration on some cheap Chromebooks.')
-            li 1503 mins recorded
-            li 583 actionable task
-            li 89 Sessions in 1st mth
-            li 24 Chromebooks
-            li 6 prototype/session updates
-            li 0 to 68 End Users in 1st mth
-
-        +recent-project('AI/ML Model Building',
-        'Building quality models for Artificial Intelligence and Machine Learning is extensively labor intensive. A single model can require hundreds of user hours just to get to the first iteration. A tool was needed to help Data Scientist and Subject Matter Experts collaboratively iterate and build models. ')
-            li 80% time reduction on end users
-            li Introduced the opportunity for rapid iteration and versioning
-            li Dramatically reduced the cognitive load on DS & SME’s 
-            li Creation of a community for model sharing
-
-        +recent-project('AI/ML Surveillance Platform',
-        'Teaching a machine to understand Human communication is challenging. The application here is a tool that allows the machine to alert users to concerning communication language and patterns of monitored users at scale.')
-            li 10+ million emails daily
-            li 120+ hours of audio hourly
-            li Agnostic workflows across comms, and behavioral patterns
-            li Multiple UX Design patents (audio, timeline, profile, comm review, etc)
-
-        +recent-project('AI/ML Electronic Health Record',
-        'The EHR has grown into a mess with the heavy regulation, insurance reqs, complicated interactions, and developer lead design. This project was a radical departure from the standard. Using simplified workflows, user centering design, and Machine Learning I created a new paradigm for Physician software. ')
-            li Tablet forced workflows
-            li Created a National Physician User Group
-            li Reduced “Time in EHR” from > 4 hrs daily to < 30 min daily
-            li Multiple UX Design patents (timeline, ordering, reconciliation, shared collaborative experience)
-   
-    .stats.reveal#numbers
-      h4 Leadership & Impact
-      .stats-grid
-        .stats-column
-          h5 Leadership
-          ul.leadership-metrics
+              a(href="http://bit.ly/2GX7Ypn" target="_blank" rel="noopener noreferrer")
+                span.writing-title 9 Opportunities for the new Head of News Feed @Facebook Design
+                span.writing-arrow ↗
             li
-              span.label Design org scope
-              span.value Global Head of Product Design, Director of UX, Creative Director (UX)
+              a(href="http://bit.ly/2qtQ3xb" target="_blank" rel="noopener noreferrer")
+                span.writing-title Why I left Sketch + InVision like an old sock (or why I love Figma)
+                span.writing-arrow ↗
             li
-              span.label Teams
-              span.value Small startup squads to multi-team enterprise product organizations
+              a(href="http://bit.ly/2Ullwmz" target="_blank" rel="noopener noreferrer")
+                span.writing-title Ambitious Guilt: No longer feeling guilt when a side product or idea dies
+                span.writing-arrow ↗
             li
-              span.label Collaboration
-              span.value Partnering with Product, Engineering, Data Science, Sales, and Executive leadership
+              a(href="http://bit.ly/2RWESNa" target="_blank" rel="noopener noreferrer")
+                span.writing-title Designing Wordplay +/-
+                span.writing-arrow ↗
             li
-              span.label Focus
-              span.value Design systems, research programs, and operational rigor to support innovation
-        .stats-column
-          h5 Build stats
-          mixin number(value,title)
+              a(href="http://bit.ly/399gptN" target="_blank" rel="noopener noreferrer")
+                span.writing-title 3 Day Design Sprint: UX Triage
+                span.writing-arrow ↗
             li
-              h3= value
-                span= title
-          ul.numbers
-            +number("66","Websites")
-            +number("63","Brands Built")
-            +number("55","Design Sprints Facilitated")
-            +number("30","Mobile Apps")
-            +number("17","Featured Medium Posts")
-            +number("14","Web Apps")
-            +number("05","AI/ML Projects")
-            +number("05","Enterprise Applications Led")
-            +number("04","Hardware/Wearables")
-            +number("02","Chatbots")
-            +number("02","Enterprise Research Programs")
+              a(href="http://bit.ly/1HkMRKS" target="_blank" rel="noopener noreferrer")
+                span.writing-title Your Content Feed is Broken
+                span.writing-arrow ↗
 
-    .projects-clients.reveal#highlights       
-        h4 Highlights
-        mixin content(title, link1)
-            .project-content
-                .logo-box
-                .copy
-                    p.strong= title
-                    if block
-                        block
-                    else
-                        p No content provided
-                    a.web(href=link1 target="_blank" rel="noopener noreferrer") Link
-        mixin project(title, src, link1)
-            li.project(class!=attributes.content factor="0")
-                ul.items
-                    li.video
-                        video(src=src poster="https://source.unsplash.com/500x300" autoplay loop muted)
-                    li.content
-                        +content(title, link1)
-                            if block
-                                block
-                            else
-                                p No content provided
+    footer.site-footer#contact
+      .container.footer-inner
+        .footer-primary
+          h2 Let's talk leadership, AI product strategy, or NDA case walkthroughs.
+          p For executive design leadership roles, board advisory, or speaking inquiries, reach out directly.
+          .footer-actions
+            a.btn.btn-inverted(href="mailto:hello@tyrale.com?subject=Executive%20Inquiry%20%E2%80%94%20tyrale.com") Email hello@tyrale.com →
+            a.btn.btn-inverted-outline(href="files/Tyrale%20Bloomfield.pdf" target="_blank" rel="noopener noreferrer") Download Resume (PDF)
+        .footer-meta
+          .footer-links
+            a(href="https://linkedin.com/in/tyrale" target="_blank" rel="noopener noreferrer") LinkedIn ↗
+            a(href="https://medium.com/@tyrale" target="_blank" rel="noopener noreferrer") Medium ↗
+            a(href="https://github.com/tyrale" target="_blank" rel="noopener noreferrer") GitHub ↗
+          p.footer-loc Tyrale Bloomfield · Nolensville, TN (Nashville Metro) · Open to Remote
 
-        
-        ul.project-list
-            +project("Digital Reasoning User Research", "./img/drvideo.mp4", "http://bit.ly/2GTtA64")(content="content-box-dr")
-                p A research process that converts user interactions and feedback into useable, trackable, cross-referenced data points available to the entire team. 
-            +project("Digital Reasoning", "./img/dr.mp4", "http://digitalreasoning.com")(content="content-box-dr")
-                p Conduct Surveillance uses patented AI to turn all forms of communications and structured data into discoverable, understandable, and actionable insights.
-            +project("Startbox", "./img/startbox.mp4", "http://startboxor.com")(content="content-box-sb")
-                p Prevent wrong-site surgery and capture near misses through a real-time, data-driven approach.
-            +project("Avenel", "./img/medical.mp4", "http://avenel.com")(content="content-box-av")
-                p The first AI/Machine Learning EHR that assists Providers in the office.
-            //- +project("The Open Shift", "./img/theopenshift.mp4", "http://theopenshift.com", "tyrale.com", "./img/theopenshift.jpg")(content="content-box-os")
-            //-     p A service industry chatbot to help fill open shifts. Simple, clever, and clear.
-            //- +project("Wordplay +/-", "./img/wordplay.mp4", "https://medium.com/@tyrale/designing-wordplay-104d143ba05c")(content="content-box-3")
-            //-     p The new way to word play. Both players are given a word where in turn they can add, remove, or rearrange the letters to create a new word.
-            //- +project("Identity Card", "./img/identity.mp4", "http://blustor.co", "https://www.businesswire.", "https://www.businesswire.com/news/home/20170925006170/en/ADDING-MULTIMEDIA-BluStor%E2%80%99s-Breakthrough-Technology-Prevents-Identity")(content="content-box-4")
-            //-     p Security in the palm of your hand. Welcome to the future of password & identity management.
-            +project("Shade.io", "./img/shade.mp4","https://verypossible.com/case-studies/shade")(content="content-box-5")
-                p The Shade UV sensor is the only scientific way to control your sunlight exposure.
-            //- +project("Joker Greeting", "./img/joker4.mp4", "http://jokergreeting.com", "tyrale.com", "http://abcnews.go.com/US/diabolical-joker-birthday-card-plays-music-destroyed-battery/story?id=30143302")(content="content-box-6")
-            //-     p Truly, the gift that keeps giving... you heartache.
-            +project("Very", "./img/very.mp4", "http://verypossible.com")(content="content-box-7")
-                p 28 Design Sprints in 2 years for various startups. Fully distributed team in an extremely fast paced environment. 
-            +project("nok", "./img/nok.mp4", "http://ordernok.com")(content="content-box-8")
-                p We set out to make a wallet that carries ONLY what you need. 3 cards, 1 ID, weighing 1gm. Plus, a pocket for cash.
-            //- +project("UX Triage", "./img/uxtriage.mp4", "http://uxtriage.com", "https://medium.com/startup-grind/3-day-design-sprint-ux-triage-e9c2b251664a", "https://medium.com/startup-grind/3-day-design-sprint-ux-triage-e9c2b251664a")(content="content-box-9")
-            //-     p UX Triage is the result of a deliberate & relentless pursuit to simplify the problem solving workflow for designers. Through the use of thoughtfully pure simplicity.
-
-    .articles#articles
-        h4 Articles
-        ul.articles
-            mixin article(title, link1)
-                li.article.reveal(class!=attributes.content factor="0")
-                    a.web(href=link1)=title
-
-            +article(
-                "Empowering enterprise users to become experience advocates",
-                "http://bit.ly/2GTtA64")
-            +article(
-                "9 Opportunities for the new Head of News Feed @Facebook Design",
-                "http://bit.ly/2GX7Ypn")
-            +article(
-                "Designing non-linear navigation for machine learning and topic modeling experiences",
-                "http://bit.ly/2Umzfty")
-            +article(
-                "Idea to validation and decision: one design process in practice",
-                "http://bit.ly/3baY6pV")
-            +article(
-                "Ambitious Guilt: No longer feeling guilt when a side product/idea dies.",
-                "http://bit.ly/2Ullwmz")
-            +article(
-                "Designing Wordplay +/-",
-                "http://bit.ly/2RWESNa")
-            +article(
-                "Why I left Sketch + Invision like a old sock. (or why I love Figma)",
-                "http://bit.ly/2qtQ3xb")
-            +article(
-                "3 Day Design Sprint: UX Triage",
-                "http://bit.ly/399gptN")
-            +article(
-                "Your Content Feed is Broken",
-                "http://bit.ly/1HkMRKS")
-    
-
-  .resume.reveal#contact
-    h4 Resume & Contact
-    p
-        | Prefer structured details?
-        |  
-        a(href="files/Tyrale Bloomfield.pdf") Download resume (PDF)
-        | .
-    p For speaking, advisory, or leadership roles, email 
-        a(href="mailto:hello@tyrale.com") hello@tyrale.com
-        | .
-
-  .social.reveal
-    p
-        a(href="http://medium.com/@tyrale") Medium
-        | /
-        a(href="http://instagram.com/tyrale") Instagram
-        | /
-        a(href="http://twitter.com/tyrale") Twitter
-        
-    span I don't particpate on Social Media much, but I have the links...
-
-  script(src="js/jquery.js" type="text/javascript")
-  script(src="js/client.js" type="text/javascript")
+    script(src="js/client.js")
